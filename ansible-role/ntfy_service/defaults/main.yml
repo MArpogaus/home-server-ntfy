@@ -1,5 +1,5 @@
 ---
-ntfy_service_server_image: "docker.io/binwiederhier/ntfy:v2.28.0"
+ntfy_service_server_image: "docker.io/binwiederhier/ntfy:v2.39.0"
 
 ntfy_service_users: {}
 
